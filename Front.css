@@ -1,0 +1,189 @@
+إعدادات الخط والخلفية العامة للموقع
+body {
+    background-color: #0d1117; /* لون الخلفية الداكن جداً */
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+/* حاوية الفورم الرئيسية */
+.container {
+    background-color: #161b22; /* لون الكارت الداكن */
+    border: 1px solid #30363d;
+    border-radius: 16px;
+    padding: 30px;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* تنسيق العناوين (Labels) فوق الحقول */
+.form-label {
+    color: #c9d1d9;
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: inline-block;
+}
+
+/* تنسيق حقول الإدخال (Inputs) */
+.form-control {
+    background-color: #21262d !important; /* لون الحقل الداخلي */
+    border: 1px solid #30363d !important;
+    color: #ffffff !important;
+    border-radius: 8px !important;
+    padding: 12px 15px !important;
+    transition: all 0.3s ease;
+}
+
+/* تأثير عند الضغط داخل الحقل لتغيير لون الحواف */
+.form-control:focus {
+    background-color: #21262d !important;
+    border-color: #1fadc5 !important;
+    box-shadow: 0 0 0 3px rgba(31, 173, 197, 0.25) !important;
+    color: #ffffff !important;
+}
+
+/* تخصيص نصوص الـ Placeholder لتكون واضحة وضبابية قليلاً */
+.form-control::placeholder {
+    color: #8b949e;
+    opacity: 0.7;
+}
+
+/* تنسيق التيك بوكس (Checkbox) وشروطه */
+.form-check-label {
+    color: #8b949e;
+    cursor: pointer;
+}
+.form-check-input {
+    background-color: #21262d;
+    border-color: #30363d;
+    cursor: pointer;
+}
+.form-check-input:checked {
+    background-color: #1fadc5;
+    border-color: #1fadc5;
+}
+
+/* تنسيق زر Create User مثل الصورة تماماً */
+.btn-primary {
+    background-color: #1fadc5 !important; /* اللون السماوي/التركواز */
+    border: none !important;
+    color: #0d1117 !important; /* لون النص داكن ليتماشى مع الخلفية الفاتحة للزر */
+    font-weight: bold !important;
+    font-size: 1.1rem !important;
+    padding: 12px !important;
+    border-radius: 12px !important;
+    width: 100%;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 15px rgba(31, 173, 197, 0.2);
+}
+
+/* تأثير عند تمرير الماوس فوق الزر */
+.btn-primary:hover {
+    background-color: #1793a8 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(31, 173, 197, 0.4);
+}
+
+
+
+
+
+.table-responsive{
+    background-color: #0d1117;
+}
+.table{
+    background-color: #f44336;
+}
+
+
+
+.btn-edit {
+    background-color: transparent !important;
+    border: 1px solid #d4a017 !important;
+    color: #d4a017 !important;
+    border-radius: 6px !important;
+    padding: 4px 14px !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    margin-right: 6px !important;
+}
+
+.btn-edit:hover {
+    background-color: #d4a017 !important;
+    color: #0f172a !important;
+}
+
+.btn-delete {
+    background-color: transparent !important;
+    border: 1px solid #ef4444 !important;
+    color: #ef4444 !important;
+    border-radius: 6px !important;
+    padding: 4px 14px !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+}
+
+.btn-delete:hover {
+    background-color: #ef4444 !important;
+    color: #fff !important;
+}
+
+
+
+ 
+        .form-control, .form-control:focus {
+            background-color: #1e293b;
+            border-color: #334155;
+            color: #e2e8f0;
+        }
+        .form-control::placeholder {
+            color: #64748b;
+        }
+        .table {
+            color: #e2e8f0;
+            background-color: #1e293b;
+            border-radius: 10px;
+        }
+        .btn-primary {
+            background-color: #06b6d4;
+            border-color: #06b6d4;
+            color: #0f172a;
+            font-weight: bold;
+        }
+        .btn-primary:hover {
+            background-color: #0891b2;
+            border-color: #0891b2;
+        }
+        .btn-warning {
+            background-color: #f59e0b;
+            border-color: #f59e0b;
+            color: #0f172a;
+        }
+        .btn-danger {
+            background-color: #ef4444;
+            border-color: #ef4444;
+        }
+        .btn-secondary {
+            background-color: #475569;
+            border-color: #475569;
+            color: #e2e8f0;
+        }
+        .form-label {
+            color: #94a3b8;
+        }
+        .form-check-label {
+            color: #94a3b8;
+        }
+
+
+
